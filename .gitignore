@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+**/bin/
+**/obj/
+**/__pycache__/
+**/.venv/
+**/venv/
+*.py[cod]
+.vscode/
+.idea/
+logs/
